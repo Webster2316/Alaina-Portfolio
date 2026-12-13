@@ -3,23 +3,39 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Portfolio</title>
-   <link href="index.css" rel="stylesheet" />
-    <script src="index.js" defer></script>
+  <title>Alaina Saher | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,500..800,100,1;1,9..144,500..800,100,1&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="index.css" rel="stylesheet">
+  <script src="index.js" defer></script>
 </head>
-<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="70">
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="80" tabindex="0">
+
+  <!-- Floating petals (decorative) -->
+  <div class="floaters" aria-hidden="true">
+    <span style="--x:5%;--s:1.6rem;--d:26s;--delay:-4s">✿</span>
+    <span style="--x:16%;--s:1rem;--d:20s;--delay:-12s">✦</span>
+    <span style="--x:28%;--s:2rem;--d:32s;--delay:-20s">❀</span>
+    <span style="--x:41%;--s:1.2rem;--d:23s;--delay:-8s">♥</span>
+    <span style="--x:55%;--s:1.8rem;--d:29s;--delay:-16s">✿</span>
+    <span style="--x:68%;--s:1rem;--d:21s;--delay:-2s">✦</span>
+    <span style="--x:80%;--s:1.5rem;--d:27s;--delay:-24s">♥</span>
+    <span style="--x:92%;--s:2rem;--d:34s;--delay:-10s">❀</span>
+  </div>
 
   <!-- Navbar -->
-  <nav id="navbar" class="navbar navbar-expand-lg navbar-dark bg-light fixed-top">
+  <nav id="navbar" class="navbar navbar-expand-lg fixed-top">
     <div class="container">
-      <a class="navbar-brand fw-bold " href="#home">Alaina Saher</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+      <a class="navbar-brand" href="#home">Alaina Saher</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navmenu">
         <ul class="navbar-nav ms-auto">
           <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
           <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
         </ul>
@@ -28,105 +44,229 @@
   </nav>
 
   <!-- Hero -->
-  <section id="home" class="vh-100 d-flex align-items-center text-center bg-dark text-light">
+  <header id="home" class="hero">
+    <span class="spark s1" aria-hidden="true">✦</span>
+    <span class="spark s2" aria-hidden="true">✿</span>
+    <span class="spark s3" aria-hidden="true">✦</span>
+    <span class="spark s4" aria-hidden="true">❀</span>
     <div class="container">
-      <h1 class="display-4 fw-bold">Hello, I’m <span class="text-light">Alaina</span></h1>
-      <p class="lead">Aspiring Software Developer | the site is a work in progress😓 Theres a bunch more stuff I need to add and also the links to some of the project websites might not work as im struggling to figure out how to set it up. I didnt realise it was that complicated to publish a website... Sorry about that BUT the codes should be accessible on gitHub^-^</p>
-      <a href="#projects" class="btn btn-light btn-new  btn-lg mt-3 txt">View My Work</a>
+      <p class="hello-tag">hi there! <span class="wave" aria-hidden="true">👋</span></p>
+      <h1>I’m <span class="squiggle">Alaina</span>,<br>an aspiring software developer.</h1>
+      <p class="lead hero-note">Fair warning: this site is still a work in progress 😓 There’s lots more to add, and a few project demos might not load yet because I’m still working out how to publish them. I didn’t realise it was that complicated! The code is all on GitHub though ^-^</p>
+      <a href="#work" class="btn btn-sticker btn-lg mt-3">Peek at my work</a>
     </div>
-  </section>
+    <svg class="scallop" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 40V20Q25 0 50 20T100 20T150 20T200 20T250 20T300 20T350 20T400 20T450 20T500 20T550 20T600 20T650 20T700 20T750 20T800 20T850 20T900 20T950 20T1000 20T1050 20T1100 20T1150 20T1200 20V40Z"/>
+    </svg>
+  </header>
+
+  <!-- Scrolling ribbon (decorative) -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track"><span>✿ aspiring developer ✿ bug squasher ✿ coffee-powered ✿ always learning ✿ ✿ aspiring developer ✿ bug squasher ✿ coffee-powered ✿ always learning ✿ ✿ aspiring developer ✿ bug squasher ✿ coffee-powered ✿ always learning ✿ </span><span>✿ aspiring developer ✿ bug squasher ✿ coffee-powered ✿ always learning ✿ ✿ aspiring developer ✿ bug squasher ✿ coffee-powered ✿ always learning ✿ ✿ aspiring developer ✿ bug squasher ✿ coffee-powered ✿ always learning ✿ </span></div>
+  </div>
 
   <!-- About -->
   <section id="about" class="py-5">
     <div class="container">
-      <div class="row align-items-center">
-        <div class="col-md-6">
-          <h2>About Me</h2>
-          <p>Hello! I’m a passionate IT student with a strong interest in app development and enhancing user experiences. Driven by curiosity and a love for technology, I continuously seek opportunities to learn, grow, and apply my knowledge through coursework, personal projects, and collaborative teamwork.<br><br>
-
-My background in both IT and business has helped me develop strong communication, time management, and problem-solving skills—essential qualities for working effectively in diverse teams and fast-paced environments.<br><br>
-
-I’m committed to gaining hands-on experience, building connections with industry professionals, and embracing new challenges that push me to improve. Whether working independently or as part of a team, I’m always eager to contribute meaningfully and keep evolving as a future developer.</p>
+      <div class="row gy-5">
+        <div class="col-lg-6">
+          <h2 class="section-title">About me</h2>
+          <p>Hello! I’m a passionate IT student with a strong interest in app development and enhancing user experiences. Driven by curiosity and a love for technology, I continuously seek opportunities to learn, grow, and apply my knowledge through coursework, personal projects, and collaborative teamwork.</p>
+          <p>My background in both IT and business has helped me develop strong communication, time management, and problem-solving skills, which are essential for working effectively in diverse teams and fast-paced environments.</p>
+          <p>I’m committed to gaining hands-on experience, building connections with industry professionals, and embracing new challenges that push me to improve. Whether working independently or as part of a team, I’m always eager to contribute meaningfully and keep evolving as a future developer.</p>
         </div>
-       <div class="col-md-6">
-  <h3>Skills</h3>
+        <div class="col-lg-6">
+          <h3 class="section-title small-title">Skills</h3>
 
-  <!-- Technical Skills -->
-  <h5 class="mt-3">Technical Skills</h5>
-  <div class="mb-3">
-    <span class="badge bg-primary me-1 mb-1">JavaScript / Node.js</span>
-    <span class="badge bg-primary me-1 mb-1">React / Bootstrap</span>
-    <span class="badge bg-primary me-1 mb-1">HTML / CSS</span>
-    <span class="badge bg-primary me-1 mb-1">Python</span>
-    <span class="badge bg-primary me-1 mb-1">Java (J2EE)</span>
-    <span class="badge bg-primary me-1 mb-1">SQL / Databases</span>
-  </div>
+          <h5 class="skill-head">Technical</h5>
+          <div class="mb-3">
+            <span class="chip">JavaScript / TypeScript / Node.js</span>
+            <span class="chip">React / Bootstrap</span>
+            <span class="chip">HTML / CSS</span>
+            <span class="chip">Python</span>
+            <span class="chip">Java (J2EE)</span>
+            <span class="chip">SQL / Databases</span>
+          </div>
 
-  <!-- Version Control & CI/CD -->
-  <h5>Version Control & CI/CD</h5>
-  <div class="mb-3">
-    <span class="badge bg-success me-1 mb-1">Git & GitHub</span>
-    <span class="badge bg-success me-1 mb-1">GitHub Actions</span>
-    <span class="badge bg-success me-1 mb-1">Branching & Merging</span>
-    <span class="badge bg-success me-1 mb-1">CI/CD Pipelines</span>
-  </div>
+          <h5 class="skill-head">Version control &amp; CI/CD</h5>
+          <div class="mb-3">
+            <span class="chip">Git &amp; GitHub</span>
+            <span class="chip">GitHub Actions</span>
+            <span class="chip">Branching &amp; Merging</span>
+            <span class="chip">CI/CD Pipelines</span>
+          </div>
 
-  <!-- Tools & Platforms -->
-  <h5>Tools & Platforms</h5>
-  <div class="mb-3">
-    <span class="badge bg-info me-1 mb-1">Eclipse IDE</span>
-    <span class="badge bg-info me-1 mb-1">VS Code</span>
-    <span class="badge bg-info me-1 mb-1">Postman</span>
-    <span class="badge bg-info me-1 mb-1">Microsoft Office</span>
-  </div>
+          <h5 class="skill-head">Tools &amp; platforms</h5>
+          <div class="mb-3">
+            <span class="chip">Eclipse IDE</span>
+            <span class="chip">StackBlitz</span>
+            <span class="chip">Godot</span>
+            <span class="chip">VS Code</span>
+            <span class="chip">Postman</span>
+            <span class="chip">MS Power Automate</span>
+            <span class="chip">Microsoft Office</span>
+          </div>
 
-  <!-- Soft Skills -->
-  <h5>Soft Skills</h5>
-  <div class="mb-3">
-    <span class="badge bg-warning text-dark me-1 mb-1">Problem Solving</span>
-    <span class="badge bg-warning text-dark me-1 mb-1">Team Collaboration</span>
-    <span class="badge bg-warning text-dark me-1 mb-1">Communication</span>
-    <span class="badge bg-warning text-dark me-1 mb-1">Time Management</span>
-    <span class="badge bg-warning text-dark me-1 mb-1">Adaptability</span>
-  </div>
-</div>
+          <h5 class="skill-head">Soft skills</h5>
+          <div class="mb-3">
+            <span class="chip chip-soft">Problem solving</span>
+            <span class="chip chip-soft">Team collaboration</span>
+            <span class="chip chip-soft">Communication</span>
+            <span class="chip chip-soft">Time management</span>
+            <span class="chip chip-soft">Adaptability</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <!-- Work carousel (screenshots only, no links) -->
+  <section id="work" class="py-5 band">
+    <div class="container">
+      <h2 class="section-title text-center">Work projects</h2>
+      <p class="text-center work-intro">These live behind closed doors, so you get a sneak peek instead of a link.</p>
+
+      <div id="workCarousel" class="carousel slide" data-bs-interval="false" aria-label="Work projects">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#workCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#workCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#workCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <div class="carousel-inner">
+
+          <!-- Slide 1 -->
+          <div class="carousel-item active">
+            <div class="row align-items-center g-4 slide-row">
+              <div class="col-md-7">
+                <div class="browser tilt-l">
+                  <div class="browser-bar"><i></i><i></i><i></i></div>
+                  <div class="shot">
+                    <!-- Replace this div's contents with: <img src="images/work-1.png" alt="Screenshot of ..." class="img-fluid"> -->
+                    <div class="ph-nav"></div>
+                    <div class="ph-title"></div>
+                    <div class="ph-row"><span></span><span></span><span></span></div>
+                    <div class="ph-line"></div><div class="ph-line short"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-5">
+                <div class="note-card">
+                  <span class="stamp">Private</span>
+                  <h3>Internal web tool</h3>
+                  <p>Short description of what it does and who it helps. One or two sentences is plenty.</p>
+                  <div><span class="chip chip-sm">React</span> <span class="chip chip-sm">TypeScript</span> <span class="chip chip-sm">Tailwind</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <div class="row align-items-center g-4 slide-row">
+              <div class="col-md-7">
+                <div class="browser tilt-r">
+                  <div class="browser-bar"><i></i><i></i><i></i></div>
+                  <div class="shot">
+                    <!-- Replace with: <img src="images/work-2.png" alt="Screenshot of ..." class="img-fluid"> -->
+                    <div class="ph-nav"></div>
+                    <div class="ph-grid"><span></span><span></span><span></span><span></span></div>
+                    <div class="ph-line"></div><div class="ph-line short"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-5">
+                <div class="note-card">
+                  <span class="stamp">Private</span>
+                  <h3>Database-backed app</h3>
+                  <p>Short description of what it does and what you built. Mention the part you’re proudest of.</p>
+                  <div><span class="chip chip-sm">API</span> <span class="chip chip-sm">PostgreSQL</span> <span class="chip chip-sm">Vercel</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel-item">
+            <div class="row align-items-center g-4 slide-row">
+              <div class="col-md-7">
+                <div class="browser tilt-l">
+                  <div class="browser-bar"><i></i><i></i><i></i></div>
+                  <div class="shot">
+                    <!-- Replace with: <img src="images/work-3.png" alt="Screenshot of ..." class="img-fluid"> -->
+                    <div class="ph-title"></div>
+                    <div class="ph-flow"><span></span><b></b><span></span><b></b><span></span></div>
+                    <div class="ph-line"></div><div class="ph-line short"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-5">
+                <div class="note-card">
+                  <span class="stamp">Private</span>
+                  <h3>Automation flow</h3>
+                  <p>Short description of the problem it solved and the time it saved.</p>
+                  <div><span class="chip chip-sm">Power Automate</span> <span class="chip chip-sm">SharePoint</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#workCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#workCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
       </div>
     </div>
   </section>
 
   <!-- Projects -->
-  <section id="projects" class="py-5 bg-light">
+  <section id="projects" class="py-5">
     <div class="container">
-      <h2 class="text-center mb-4">Projects</h2>
+      <h2 class="section-title text-center mb-4">Personal &amp; school projects</h2>
       <div class="row g-4">
-        <div class="col-md-4">
-          <div class="card h-100 shadow-sm">
+        <div class="col-md-6 col-lg-3">
+          <div class="card project-card h-100 tilt-l">
+            <div class="card-body">
+              <h5 class="card-title">The abandoned ChatApp</h5>
+              <p class="card-text">My passion project based on my two favourite games, until I got burnt out.</p>
+              <a href="https://solo-project-test.vercel.app/" class="btn btn-sticker btn-sm">Demo</a>
+              <a href="https://github.com/Webster2316/unnamedChatAppLOLOL" class="btn btn-outline-wine btn-sm">Code</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card project-card h-100 tilt-r">
             <div class="card-body">
               <h5 class="card-title">Year 1 JavaScript project</h5>
-              <p class="card-text">Year 1 project for a shopping catelog using web components.</p>
-              <a href="#" class="btn btn-primary btn-new btn-sm">Demo</a>
-              <a href="https://github.com/Webster2316/FOP2" class="btn btn-outline-dark btn-sm">Code</a>
+              <p class="card-text">A shopping catalogue built with web components.</p>
+              <a href="#" class="btn btn-sticker btn-sm">Demo</a>
+              <a href="https://github.com/Webster2316/FOP2" class="btn btn-outline-wine btn-sm">Code</a>
             </div>
           </div>
         </div>
-        <div class="col-md-4">
-          <div class="card h-100 shadow-sm">
+        <div class="col-md-6 col-lg-3">
+          <div class="card project-card h-100 tilt-l">
             <div class="card-body">
-              <h5 class="card-title">Year 1 back end dev project</h5>
-              <p class="card-text">gamified fitness tracker site for back end development</p>
-              <a href="#" class="btn btn-primary btn-new btn-sm">Demo</a>
-              <a href="https://github.com/Webster2316/BED-GamifiedFitnessTracker" class="btn btn-outline-dark btn-sm">Code</a>
+              <h5 class="card-title">Year 1 back end project</h5>
+              <p class="card-text">A gamified fitness tracker site for back end development.</p>
+              <a href="#" class="btn btn-sticker btn-sm">Demo</a>
+              <a href="https://github.com/Webster2316/BED-GamifiedFitnessTracker" class="btn btn-outline-wine btn-sm">Code</a>
             </div>
           </div>
         </div>
-        <div class="col-md-4">
-          <div class="card h-100 shadow-sm">
+        <div class="col-md-6 col-lg-3">
+          <div class="card project-card h-100 tilt-r">
             <div class="card-body">
-              <h5 class="card-title">Year 1 front end dev project</h5>
-              <p class="card-text">School website to celebrate sp70.</p>
-              <a href="https://webster2316.github.io/FEDSP70site/" class="btn btn-new btn-sm">Demo</a>
-              <a href="https://github.com/Webster2316/FEDSP70site" class="btn btn-outline-dark btn-sm">Code</a>
+              <h5 class="card-title">Year 1 front end project</h5>
+              <p class="card-text">A school website celebrating SP70.</p>
+              <a href="https://webster2316.github.io/FEDSP70site/" class="btn btn-sticker btn-sm">Demo</a>
+              <a href="https://github.com/Webster2316/FEDSP70site" class="btn btn-outline-wine btn-sm">Code</a>
             </div>
           </div>
         </div>
@@ -134,25 +274,23 @@ I’m committed to gaining hands-on experience, building connections with indust
     </div>
   </section>
 
-  <!-- Contact -->
-  <section id="contact" class="py-5">
-    <div class="container">
-      <h2 class="text-center mb-4">Contacts</h2>
-      <div class="row justify-content-center">
-        <div class="col-md-8">
-          <div class="text-center mt-4">
-            <a href="https://github.com/Webster2316" class="me-3">GitHub</a>
-            <a href="https://www.linkedin.com/in/alaina-saher/" class="me-3">LinkedIn</a>
-            <p>Email: Alaina@317@gmail.com</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- Footer -->
-  <footer class="text-light text-center py-3">
-    <p class="mb-0">&copy; 2025 Your Name. All rights reserved.</p>
+  <!-- Footer / contact -->
+  <footer id="contact" class="site-footer text-center">
+    <svg class="foot-scallop" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 40V20Q25 0 50 20T100 20T150 20T200 20T250 20T300 20T350 20T400 20T450 20T500 20T550 20T600 20T650 20T700 20T750 20T800 20T850 20T900 20T950 20T1000 20T1050 20T1100 20T1150 20T1200 20V40Z"/>
+    </svg>
+    <div class="container py-4">
+      <h2 class="foot-title">Say hello</h2>
+      <div class="bouncers" aria-hidden="true"><span>✿</span><span>♥</span><span>✦</span><span>♥</span><span>✿</span></div>
+      <p class="foot-pills">
+        <a href="https://github.com/Webster2316" class="foot-pill">GitHub</a>
+        <a href="https://www.linkedin.com/in/alaina-saher/" class="foot-pill">LinkedIn</a>
+        <a href="mailto:Alaina2317@gmail.com" class="foot-pill">Alaina2317@gmail.com</a>
+        <a href="tel:+6589461080" class="foot-pill">+65 8946 1080</a>
+      </p>
+      <p class="foot-copy">&copy; 2025 Alaina Saher. Made with ✿ and a lot of debugging.</p>
+    </div>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
