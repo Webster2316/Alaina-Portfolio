@@ -46,6 +46,13 @@ h1, h2, h3, h4, h5, .navbar-brand {
   font-weight: 700; padding: .25rem 1rem; border-radius: 999px;
   transform: rotate(-3deg); margin-bottom: 1rem;
 }
+.hero-img {
+  max-height: 16rem;                    
+  transform: translateX(40px) rotate(6deg);  
+  border: 3px solid var(--blush);
+  border-radius: 24px;
+  box-shadow: 8px 8px 0 var(--wine-deep);
+}
 .squiggle {
   text-decoration: underline wavy var(--blush);
   text-decoration-thickness: .08em; text-underline-offset: .15em;
