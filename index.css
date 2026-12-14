@@ -47,8 +47,8 @@ h1, h2, h3, h4, h5, .navbar-brand {
   transform: rotate(-3deg); margin-bottom: 1rem;
 }
 .hero-img {
-  max-height: 14rem;                    
-  transform: translate(90px, 50px) rotate(16deg);  
+  max-height: 10rem;                    
+  transform: translate(90px, 70px) rotate(11deg);  
   border: 3px solid var(--blush);
   border-radius: 24px;
   box-shadow: 8px 8px 0 var(--wine-deep);
